@@ -92,3 +92,7 @@ count.setState(() => 5); // Logs: "The count is now: 5"
 // Later, to cleanup
 unsubscribe();
 ```
+
+## Persistent Wizards
+
+For multi-step settings flows that must survive refreshes, synchronize across tabs, migrate older local drafts, and retry saves blocked by poor network conditions, see [Persistent Wizard Sessions](./wizard-session).
